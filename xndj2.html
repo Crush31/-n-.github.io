@@ -19,8 +19,11 @@
             line-height: 1.6;
             background: linear-gradient(135deg, #0a0a1a 0%, #1a1a3a 50%, #0a0a1a 100%);
             background-image: url(./xn/2.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
             min-height: 100vh;
-            position: relative;
+            position: relatie;
         }
         
         body::before {                               
@@ -126,10 +129,15 @@
             border-radius: 10px;
             padding: 15px;
             margin: 20px 0;
-            font-size: 16px;
+            font-size: 20px;
             color: #ff9999;
             box-shadow: 0 0 15px rgba(255, 50, 50, 0.3);
             text-align: center;
+        }
+        .time {
+            font-size: 25px;
+            color: #3a8eef;
+            margin-bottom: 20px;
         }
         
         .service-section {
@@ -144,7 +152,8 @@
         
         .service-section:hover {
             transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            
         }
         
         .service-title {
@@ -154,17 +163,25 @@
             display: flex;
             align-items: center;
             text-shadow: 0 0 8px rgba(74, 158, 255, 0.5);
+            transition: all 0.3s ease-in-out;
         }
-        
+        .service-title:hover {
+          font-size: 30px;
+        }
         .service-title::before {
             content: "▶";
             margin-right: 12px;
-            color: #ffcc00;
+            color: #f2ff00;
             text-shadow: 0 0 8px rgba(255, 204, 0, 0.5);
         }
         
+        
         .service-content {
             padding-left: 25px;
+            transition: all 0.3s ease-in-out;
+        }
+        .service-content:hover{
+            font-size: larger;
         }
         
         .price-item {
@@ -190,8 +207,12 @@
             font-size: 16px;
             text-align: left;
             box-shadow: 0 0 15px rgba(255, 100, 0, 0.2);
+            transition: all 0.3s ease-in-out;
+            
         }
-        
+         .conditions:hover {
+            font-size: larger;
+         }
         .conditions-title {
             color: #ff9900;
             font-weight: bold;
@@ -199,6 +220,10 @@
             text-align: center;
             font-size: 18px;
             text-shadow: 0 0 8px rgba(255, 153, 0, 0.4);
+            transition: all 0.3s ease-in-out;
+        }
+        .conditions-title:hover{
+            font-size: larger;
         }
         
         .footer {
@@ -208,6 +233,9 @@
             border-top: 1px solid rgba(74, 158, 255, 0.3);
             font-size: 16px;
             color: #8899cc;
+        }
+        .footer:hover{
+            font-size: larger;
         }
         
         .highlight {
@@ -318,8 +346,8 @@
             <div class="subtitle">超值体验单</div>
             <div class="warning">
                 认准官方唯一指定渠道！请勿上当受骗
-                    
             </div>
+            <div class="time"> 打手在线时间为23:00-7:00(有时加班到12:00)</div>
         </div>
         
         <div class="service-section">
